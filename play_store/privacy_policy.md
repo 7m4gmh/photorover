@@ -30,5 +30,5 @@
 ## 5. お問い合わせ
 本ポリシーに関するお問い合わせは、以下の連絡先までお願いいたします。
 
-- 開発者名: Hijiri UMEMOTO (UMEMOTOT LLC)
+- 開発者名: Hijiri UMEMOTO (UMEMOTO LLC)
 - メールアドレス:  support@umemotollc.zohodesk.jp
