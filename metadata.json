@@ -1,0 +1,8 @@
+{
+  "name": "photorover",
+  "description": "Precision still-photo interval and accelerometer-triggered pro camera with full sensor and GPS EXIF logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

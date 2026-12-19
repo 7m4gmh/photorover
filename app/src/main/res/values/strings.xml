@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">photorover</string>
+
+    <!-- Modes -->
+    <string name="mode_single">単写</string>
+    <string name="mode_interval">連続</string>
+    <string name="mode_speed">速度連動</string>
+
+    <!-- Permissions -->
+    <string name="permission_camera_title">カメラ権限が必要です</string>
+    <string name="permission_camera_desc">静止画の連続撮影・マニュアル露出制御のためにカメラへのアクセスを許可してください。</string>
+    <string name="permission_grant_camera">カメラを許可</string>
+    <string name="permission_location_cta">GPS位置情報を有効化</string>
+    <string name="permission_location_active">GPS記録中</string>
+    <string name="permission_location_off">GPS未許可</string>
+
+    <!-- Orientation -->
+    <string name="orientation_portrait">縦固定</string>
+    <string name="orientation_landscape">横固定</string>
+
+    <!-- Controls -->
+    <string name="ctrl_exposure">露出 EV</string>
+    <string name="ctrl_shutter">シャッター</string>
+    <string name="ctrl_iso">ISO感度</string>
+    <string name="ctrl_focus">フォーカス</string>
+    <string name="ctrl_wb">WB</string>
+    <string name="ctrl_interval">撮影間隔</string>
+    <string name="ctrl_max_duration">最大動作時間</string>
+    <string name="ctrl_speed_rules">速度トリガー設定</string>
+    <string name="ctrl_auto">自動</string>
+    <string name="ctrl_fixed">固定</string>
+    <string name="ctrl_lock_current">現在値固定</string>
+
+    <!-- Gallery / EXIF Inspector -->
+    <string name="exif_inspector_title">撮影済み静止画 &amp; EXIF詳細</string>
+    <string name="exif_empty_title">まだ静止画が撮影されていません</string>
+    <string name="exif_empty_desc">シャッターを押すか、連続撮影・速度連動撮影を開始すると、すべてのGPS・方位・センサーEXIF付きで保存されます。</string>
+    <string name="cd_shutter_button">シャッターを切る</string>
+    <string name="cd_switch_camera">カメラ切り替え</string>
+    <string name="cd_open_gallery">撮影済み一覧とEXIFを表示</string>
+    <string name="cd_open_settings">詳細設定を開く</string>
+    <string name="cd_toggle_orientation">画面の縦横固定を切り替え</string>
+    <string name="cd_close">閉じる</string>
+</resources>
