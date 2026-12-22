@@ -1,5 +1,7 @@
 English follows Japanese.
 
+https://play.google.com/store/apps/details?id=com.aistudio.applet.nnsjpp
+
 ## 日本語（ja-JP）
 
 ### アプリ名
